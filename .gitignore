@@ -1,6 +1,4 @@
-.ipynb_checkpoints/
-__pycache__/
-*.csv
-*.xlsx
-*.pdf
-.env
+*
+!.gitignore
+!*.ipynb
+!*.html
